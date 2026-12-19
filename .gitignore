@@ -1,0 +1,31 @@
+# Environment configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local database state and exports
+mysql-data/
+db-dumps/
+*.sql.gz
+*.dump
+*.bak
+
+# Logs
+*.log
+npm-debug.log*
